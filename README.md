@@ -5,7 +5,7 @@ This repository provides data and plotting notebooks for two quantum-measurement
 | Study | Data | Notebook |
 | --- | --- | --- |
 | [Constant-depth global shadow estimation](https://arxiv.org/abs/2609.10408) | [CSV results](results/) | [plot.ipynb](plot.ipynb) |
-| [Ultra-Precise Quantum Projective Designs from Commuting Interactions](https://arxiv.org/abs/2609.03925) | [SparseIQP tables and sample records](datasets/sparse-iqp/) | [SparseIQP plot.ipynb](datasets/sparse-iqp/plot.ipynb) |
+| [Ultra-Precise Quantum Projective Designs in Constant Depth](https://arxiv.org/abs/2609.03925) | [SparseIQP tables and sample records](datasets/sparse-iqp/) | [SparseIQP plot.ipynb](datasets/sparse-iqp/plot.ipynb) |
 
 The two datasets have independent notebooks and working directories.
 
