@@ -1,4 +1,4 @@
-# Ultra-Precise Quantum Projective Designs from Commuting Interactions
+# Ultra-Precise Quantum Projective Designs in Constant Depth
 
 Data for [arXiv:2609.03925](https://arxiv.org/abs/2609.03925).
 
