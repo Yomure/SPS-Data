@@ -1,15 +1,8 @@
-# SPS datasets
+# Constant-depth global shadow estimation
 
-This repository provides data and plotting notebooks for two quantum-measurement studies:
+This repository contains the results and plotting notebook for [*Constant-depth global shadow estimation*](https://arxiv.org/abs/2609.10408).
 
-| Study | Data | Notebook |
-| --- | --- | --- |
-| [Constant-depth global shadow estimation](https://arxiv.org/abs/2609.10408) | [CSV results](results/) | [plot.ipynb](plot.ipynb) |
-| [Ultra-Precise Quantum Projective Designs in Constant Depth](https://arxiv.org/abs/2609.03925) | [SparseIQP tables and sample records](datasets/sparse-iqp/) | [SparseIQP plot.ipynb](datasets/sparse-iqp/plot.ipynb) |
-
-The two datasets have independent notebooks and working directories.
-
-## Constant-depth global shadow estimation
+## Data
 
 | Directory | Contents |
 | --- | --- |
@@ -19,10 +12,6 @@ The two datasets have independent notebooks and working directories.
 | [`results/hadamard_trick/`](results/hadamard_trick/) | Estimates and variances for the Hadamard-trick experiments. |
 | [`results/time_vs_n/`](results/time_vs_n/) | Average classical postprocessing time per shot by qubit count. Timing columns are in seconds; multiply by 1,000 to plot in milliseconds. |
 
-### Plotting
+## Plotting
 
 Open [`plot.ipynb`](plot.ipynb) in a Python 3 Jupyter environment with NumPy, pandas, and Matplotlib. Run it from the repository root so its relative paths resolve to the included CSVs. For the postprocessing-time plot, use the CSV values converted directly to milliseconds.
-
-## SparseIQP
-
-Use [the SparseIQP dataset guide](datasets/sparse-iqp/README.md) for the result tables, notebook, and optional raw NPZ records. Run the SparseIQP notebook from its own directory.
