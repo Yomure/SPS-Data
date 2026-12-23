@@ -15,3 +15,7 @@ This repository contains the results and plotting notebook for [*Constant-depth 
 ## Plotting
 
 Open [`plot.ipynb`](plot.ipynb) in a Python 3 Jupyter environment with NumPy, pandas, and Matplotlib. Run it from the repository root so its relative paths resolve to the included CSVs. For the postprocessing-time plot, use the CSV values converted directly to milliseconds.
+
+## License
+
+The code and datasets in this repository are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
